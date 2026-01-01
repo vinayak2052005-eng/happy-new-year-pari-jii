@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year Pari Jii</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div id="page1" class="page active">
+            <h1>For someone special...</h1>
+            <div class="gift-box" onclick="nextPage(2)">
+                <div class="gift-lid"></div>
+                <div class="gift-body"></div>
+                <p class="tap-text">Tap me!</p>
+            </div>
+        </div>
+
+        <div id="page2" class="page">
+            <h2>Happy New Year, Pari Jii! ✨</h2>
+            <div class="photo-grid">
+                <div class="photo-card" onclick="revealText(this, 'You')"><img src="https://i.ibb.co/WZMLvS1/Whats-App-Image-2025-12-31-at-2-13-30-PM-1.jpg" alt="Pic 1"></div>
+                <div class="photo-card" onclick="revealText(this, 'Are')"><img src="https://i.ibb.co/RkDwWC9N/Whats-App-Image-2025-12-31-at-2-13-30-PM.jpg" alt="Pic 2"></div>
+                <div class="photo-card" onclick="revealText(this, 'Amazing')"><img src="https://i.ibb.co/HLJFcVJ5/Whats-App-Image-2025-12-31-at-2-13-31-PM.jpg" alt="Pic 3"></div>
+            </div>
+            <p id="reveal-message">Tap the photos!</p>
+            <button class="btn" id="nextBtn" style="display:none;" onclick="nextPage(3)">Open My Note</button>
+        </div>
+
+        <div id="page3" class="page">
+            <div class="letter">
+                <h3>My Dearest Pari Jii,</h3>
+                <p>As we step into this New Year, I want you to know how much you mean to me. You aren't just a part of my life; you are the reason behind my happiest smiles.</p>
+                <p>I may not be perfect, but I promise to always be there for you, through every dream and every silly moment. Thank you for being you.</p>
+                <p><strong>Wishing you the most beautiful year ahead!</strong></p>
+                <p>❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
